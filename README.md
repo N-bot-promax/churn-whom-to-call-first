@@ -4,8 +4,8 @@ A phone company can call 300 customers a month. Which ones are most likely to le
 
 **Result:** in the final test, on customers the model had never seen, 52 of the 60 with the highest risk had really left. That is 86.7%, against 26.5% if you pick by chance.
 
-- [Executive review](Executive_Review.pdf): the decision on two pages
-- [Notebook](Analysis_Notebook.ipynb): the full analysis with code and charts
+- [Executive review](Telco_Executive_Review.pdf): the decision on two pages
+- [Notebook](Telco_Analysis_Notebook.ipynb): the full analysis with code and charts
 
 ## What the project does
 
